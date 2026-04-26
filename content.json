@@ -1,0 +1,32 @@
+{
+  "name": "AO&Co. Market & Cafe",
+  "tagline": "Your neighborhood spot for delicious eats and local delights",
+  "about": "Welcome to AO&Co. Market & Cafe, your friendly St. Louis hub where good food and great company come together. Nestled in the heart of our vibrant city, we\u2019re proud to offer a cozy spot to enjoy fresh, locally-sourced meals and artisan coffee. From morning pastries to hearty lunches, every dish is crafted with care, reflecting the rich culinary spirit of St. Louis. We\u2019re more than just a cafe; we\u2019re a gathering place for neighbors and friends. A true taste of home right here in the Lou.",
+  "services": [
+    {
+      "name": "Cafe Dining Experience",
+      "description": "Enjoy our thoughtfully prepared menu in a relaxed, inviting atmosphere. We serve breakfast, lunch, and daily specials, featuring fresh ingredients and flavors that capture the spirit of St. Louis."
+    },
+    {
+      "name": "Curated Market Goods",
+      "description": "Browse our selection of unique, locally-sourced groceries and artisan products. From specialty coffees to gourmet treats, our market shelves offer quality items to enhance your home cooking and pantry."
+    },
+    {
+      "name": "Catering & Private Events",
+      "description": "Let AO&Co. bring our delicious flavors to your next gathering. We offer custom catering menus for events of all sizes, from intimate parties to business luncheons, ensuring a delightful experience."
+    }
+  ],
+  "phone": "+13148990991",
+  "address": "1641A Tower Grove Avenue",
+  "city": "St. Louis",
+  "state": "MO",
+  "zip": "",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#1cafa9",
+    "accent": "#32363c"
+  },
+  "recommended_domain": "aomarketcafe.us",
+  "template": "bold"
+}
